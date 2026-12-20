@@ -35,9 +35,10 @@ previously scored without log transformation or background correction.
 
 The error was identified and reported by Juliane Rohland, Zhisong He and
 Barbara Treutlein (ETH Zürich) in
-[#13](https://github.com/GreenleafLab/motifmatchr/issues/13). Their note with a
-detailed analysis of the impact on downstream results will be linked here once
-it is published. For technical details of the fix, see
+[#13](https://github.com/GreenleafLab/motifmatchr/issues/13). Their
+[preprint](https://www.researchsquare.com/article/rs-12072330/v1) describes the
+error and analyses its impact on downstream results. For technical details of
+the fix, see
 [#14](https://github.com/GreenleafLab/motifmatchr/pull/14).
 
 ## Installation
